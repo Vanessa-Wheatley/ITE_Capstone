@@ -1,0 +1,85 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool: ChatGPT
+Prompt: Correct any grammatical errors in my text.
+Used in: headlines, paragraphs in about me section.
+Changes: small grammar mistakes and punctuation.
+
+AI-GENERATED MEDIA
+------------------
+File:
+Tool:
+Prompt:
+
+MEDIA SOURCES
+-------------
+What it is:
+  File:images/aboutme1.jpg
+  Source:Taken by me
+  URL:
+  License:Original work
+
+  File:images/feature-design.jpg
+  Source:Canva poster edited by me
+  URL:
+  License:Original work
+
+  File:images/feature-song.jpg
+  Source:Taken by me
+  URL:
+  License:Original work
+
+  File:images/hero-1.jpg
+  Source:Taken by me
+  URL:
+  License:Original work
+  
+  File:images/hero-2.jpg
+  Source:Taken by me
+  URL:
+  License:Original work
+  
+  File:images/hero-3.jpg
+  Source:Taken by me
+  URL:
+  License:Original work
+
+  File:images/contact-hero.jpeg
+  Source:Taken by me
+  URL:
+  License:Original work
+
+  File:images/about-hero.png
+  Source: https://www.americanmeadows.com/blogs/wildflower-seeds/all-about-sunflowers?srsltid=AYCX9vKz6C3SxOAW8WomvY5h5PIH-7c9IAPcUIyRgR_N4YAcJ8St8wg_
+  URL: https://www.americanmeadows.com/blogs/wildflower-seeds/all-about-sunflowers?srsltid=AYCX9vKz6C3SxOAW8WomvY5h5PIH-7c9IAPcUIyRgR_N4YAcJ8St8wg_
+  License:?
+
+  File:images/projects-hero.jpg
+  Source: https://joshuasamazonexpeditions.com/best-time-to-visit/
+  URL: https://joshuasamazonexpeditions.com/best-time-to-visit/
+  License:Joshua's Amazon Expeditions
+
+  File:images/multimedia-hero.webp
+  Source: https://www.afar.com/travel-guides/canada/alberta/guide
+  URL: https://www.afar.com/travel-guides/canada/alberta/guide
+  License: Photo by karamysh/Shutterstock
+
+Font
+  Name: Lato
+  Source:   Google Fonts
+  URL: https://fonts.google.com/specimen/Lato?preview.script=Latn
+  License:  SIL Open Font License
+
+  Name: Lora
+  Source:   Google Fonts
+  URL: https://fonts.google.com/specimen/Lora?preview.script=Latn
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
